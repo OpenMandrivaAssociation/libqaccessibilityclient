@@ -10,10 +10,10 @@
 Summary:	Accessibility client library for Qt
 Name:		libqaccessibilityclient
 Version:	0.6.0
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://projects.kde.org/projects/playground/accessibility/libkdeaccessibilityclient
+Url:		https://invent.kde.org/libraries/libqaccessibilityclient
 Source0:	http://download.kde.org/unstable/libqaccessibilityclient/%{name}-%{version}.tar.xz
 BuildRequires:	ninja
 BuildRequires:	cmake(ECM)
